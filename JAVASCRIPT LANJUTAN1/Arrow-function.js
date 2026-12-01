@@ -5,21 +5,15 @@
 // }
 // console.log(tampilNama('Koko'));
 
-
-
-
 // Arrow function
 
 // const tampilNama = (nama) => { return ` Halo, ${nama}`};
 // console.log('Koko Koki')
 
-
 // Parameter lebih dari satu
 
 // const tampilNama = (nama, waktu) => { return ` Selamat ${waktu}, ${nama} `};
 // console.log(tampilNama('koko', 'malam'));
-
-
 
 // Parameter satu
 // implisit return
@@ -31,8 +25,6 @@
 // const tampilNama = () => 'hello world';
 // console.log(tampilNama());
 
-
-
 // let mahasiswa = ['koko', 'uus', 'kwonyuli'];
 
 // let jumlahHuruf = mahasiswa.map(function (nama){
@@ -40,22 +32,17 @@
 // });
 // console.log(jumlahHuruf);
 
-
-
 // let jumlahHuruf = mahasiswa.map(nama => nama.length);
 // console.log(jumlahHuruf);
 
 // let jumlahHuruf = mahasiswa.map(nama => ({ nama: nama, jumlahHuruf: nama.length}));
 // console.table(jumlahHuruf);
 
-
-
 // Konsep this pada arrow function
 
 // Construtor Function
 // const Mahasiswa = function() {
 //     this.nama = 'koko',
-//     this.umur = '29'
 //     this.sayHello = function () {
 //         console.log(`halo, nama saya ${this.nama}, dan saya ${this.umur} tahun`)
 //     }
@@ -77,9 +64,6 @@
 
 // const koko = new Mahasiswa();
 
-
-
-
 // Object Literal
 // const mhs1 = {
 //     nama: 'koko',
@@ -89,19 +73,15 @@
 //     }
 // }
 
+const Mahasiswa = function () {
+  ((this.nama = "koko"), (this.umur = 29));
+  this.sayHello = function () {
+    console.log(`halo, nama saya ${this.nama}, dan saya ${this.umur} tahun`);
+  };
 
+  setInterval(() => {
+    console.log(this.umur++);
+  }, 500);
+};
 
-
-// const Mahasiswa = function() {
-//     this.nama = 'koko',
-//     this.umur = 29;
-//     this.sayHello = function () {
-//         console.log(`halo, nama saya ${this.nama}, dan saya ${this.umur} tahun`)
-//     }
-
-//     setInterval(() => {
-//         console.log(this.umur++);
-//     }, 500)
-// }
-
-// const koko = new Mahasiswa();
+const koko = new Mahasiswa();

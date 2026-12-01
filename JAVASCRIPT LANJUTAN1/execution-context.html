@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EXECUTION CONTEXT, HOISTING & SCOPE</title>
+    <style>
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+      }
+
+      .box {
+        width: 100px;
+        height: 100px;
+        border-radius: 10px;
+        background: #3498db;
+        transition: 0.6s;
+        cursor: pointer;
+      }
+
+      .box.size {
+        width: 250px;
+        height: 250px;
+      }
+
+      .box.caption {
+        text-align: center;
+        line-height: 250px;
+      }
+
+      .box.caption::after {
+        content: "Kokoka!";
+        color: white;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" aria-label="Kotak animasi"></div>
+
+    <script src="execution-context.js"></script>
+  </body>
+</html>

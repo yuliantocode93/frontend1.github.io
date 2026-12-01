@@ -19,127 +19,109 @@
 //     }
 // }
 
-
-
-
 // 2. Function Declaration
 
 // const methodMahasiswa = {
-//     makan : function (porsi) {
+//   makan: function (porsi) {
 //     this.energi += porsi;
 //     console.log(`halo ${this.nama}, selamat makan`);
-//     },
+//   },
 
-//     main : function (jam) {
+//   main: function (jam) {
 //     this.energi -= jam;
 //     console.log(`halo ${this.nama}, selamat bermain`);
-//     },
+//   },
 
-//     tidur : function (jam) {
-//         this.energi += jam;
-//         console.log(`halo ${this.nama}, selamat tidur`);
-//     }
-
-// }
-
-// function Mahasiswa(nama, energi){
-//     let mahasiswa = Object.create(methodMahasiswa);
-//     mahasiswa.nama = nama;
-//     mahasiswa.energi = energi;
-    
-
-//  }
-// 
-
-// let koko = Mahasiswa('koko', 10);
-// let koki = Mahasiswa('koki', 10);
-
-
-
-// VERSI OBJECT PROTOTYPE 
+//   tidur: function (jam) {
+//     this.energi += jam;
+//     console.log(`halo ${this.nama}, selamat tidur`);
+//   },
+// };
 
 // function Mahasiswa(nama, energi) {
-//     this.nama = nama;
-//     this.energi = energi;
+//   let mahasiswa = Object.create(methodMahasiswa);
+//   mahasiswa.nama = nama;
+//   mahasiswa.energi = energi;
 // }
 
-// Mahasiswa.prototype.makan = function(porsi) {
-//     this.energi += porsi;
-//     return `Halo ${this.nama}, selamat makan`;
+// let koko = Mahasiswa("koko", 10);
+// let koki = Mahasiswa("koki", 10);
+
+// VERSI OBJECT PROTOTYPE
+
+// function Mahasiswa(nama, energi) {
+//   this.nama = nama;
+//   this.energi = energi;
 // }
 
-// Mahasiswa.prototype.main = function(jam) {
-//     this.energi -= jam;
-//     return `Halo ${this.nama}, selamat main`; 
-// }
+// Mahasiswa.prototype.makan = function (porsi) {
+//   this.energi += porsi;
+//   return `Halo ${this.nama}, selamat makan`;
+// };
 
-// Mahasiswa.prototype.tidur = function(jam) {
-//     this.energi += jam * 2;
-//     return `Halo ${this.nama}, selamat tidur`;
-// }
+// Mahasiswa.prototype.main = function (jam) {
+//   this.energi -= jam;
+//   return `Halo ${this.nama}, selamat main`;
+// };
 
-// let koko = new Mahasiswa('koko', 10);
+// Mahasiswa.prototype.tidur = function (jam) {
+//   this.energi += jam * 1;
+//   return `Halo ${this.nama}, selamat tidur`;
+// };
 
-
-
+// let koko = new Mahasiswa("koko", 10);
 
 // VERSI CLASS(versi CLASS lebih ringkas dan rapih)
 
 // class Mahasiswa {
-//     constructor (nama, energi) {
-//         this.nama = nama;
-//         this.energi = energi;
-//     }
-// makan(porsi) {
+//   constructor(nama, energi) {
+//     this.nama = nama;
+//     this.energi = energi;
+//   }
+//   makan(porsi) {
 //     this.energi += porsi;
 //     return `Halo ${this.nama}, selamat makan`;
-// }
+//   }
 
-// main(jam) {
+//   main(jam) {
 //     this.energi -= jam;
 //     return `Halo ${this.nama}, selamat main`;
-// }
+//   }
 
-// tidur(jam) {
+//   tidur(jam) {
 //     this.energi += jam * 2;
 //     return `Halo ${this.nama}, selamat tidur`;
-//  }
+//   }
 // }
 
-// let koko = new Mahasiswa('koko', 10);
-// let koki = new Mahasiswa('koki', 20);
-
+// let koko = new Mahasiswa("koko", 10);
+// let koki = new Mahasiswa("koki", 20);
 
 // let angka = [];
-let angka = [1,2,3]; 
+// // let angka = [1, 2, 3];
 // console.log(angka);
-
-
-
-
-
 
 // 3. Constractor Function ( akan memudahkan dalam membuat prototype )
 // keyword new
-// function Mahasiswa(nama, energi) {
-    
-//     this.nama = nama;
-//     this.energi = energi;
 
-//     this.makan = function (porsi) {
-//         this.energi += porsi;
-//         console.log(`halo ${this.nama}, selamat makan`);
-//     }
+function Mahasiswa(nama, energi) {
+  this.nama = nama;
+  this.energi = energi;
 
-//     this.main = function (jam) {
-//         this.energi -= jam;
-//         console.log(`halo ${this.nama}, selamat bermain`);
-//     }
+  this.makan = function (porsi) {
+    this.energi += porsi;
+    console.log(`halo ${this.nama}, selamat makan`);
+  };
 
-// }
+  this.main = function (jam) {
+    this.energi -= jam;
+    console.log(`halo ${this.nama}, selamat bermain`);
+  };
 
-// let koko = new Mahasiswa ('koko', 10);
+  this.tidur = function (jam) {
+    this.energi += jam * 2;
+    console.log(`halo ${this.nama}, selamat tidur`);
+  };
+}
 
-
-
-// 4. Object Create
+let koko = new Mahasiswa("koko", 10);
